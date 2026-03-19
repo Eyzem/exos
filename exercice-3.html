@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Exercice 3 : formulaire de contact avec champs obligatoires, liste déroulante de destinataires et options de contact.">
+    <title>Exercice 3</title>
+</head>
+<body>
+
+    <h1>Exercice 3 : Formulaire de contact</h1>
+
+    <hr>
+
+    <form action="#" method="post">
+
+        <fieldset>
+            <legend>Informations personnelles</legend>
+
+            Mlle <input type="radio" name="civilite" value="mlle">
+            Mme <input type="radio" name="civilite" value="mme">
+            M. <input type="radio" name="civilite" value="m">
+            <br><br>
+
+            <label for="prenom">Prénom</label>
+            <input type="text" id="prenom" name="prenom" placeholder="Votre prénom">
+            <br>
+
+            <label for="nom">Nom*</label>
+            <input type="text" id="nom" name="nom" placeholder="Votre nom" required>
+            <br>
+
+            <label for="email">Email*</label>
+            <input type="email" id="email" name="email" placeholder="Votre adresse mail" required>
+        </fieldset>
+
+        <fieldset>
+            <legend>Votre message</legend>
+
+            <label for="destinataire">Destinataire</label>
+            <select id="destinataire" name="destinataire">
+                <option value="general">Général</option>
+                <option value="comptabilite">Comptabilité</option>
+                <option value="sav">SAV</option>
+                <option value="service-client">Service client</option>
+            </select>
+            <br>
+
+            <label for="sujet">Sujet*</label>
+            <input type="text" id="sujet" name="sujet" placeholder="L'objet de votre message" required>
+            <br>
+
+            <textarea id="message" name="message" rows="6" cols="50" placeholder="Saisissez votre message ici" required></textarea>
+            <br>
+            <label for="message">Message*</label>
+            <br>
+
+            Ajouter une pièce jointe <input type="file" name="pj">
+        </fieldset>
+
+        <fieldset>
+            <legend>Options</legend>
+
+            <input type="checkbox" name="copie" value="1"> Recevoir une copie du message
+            <br>
+            <input type="checkbox" name="offres" value="1"> Recevoir nos offres
+
+            <hr>
+
+            Etre contacté par un conseiller
+            Non <input type="radio" name="contact" value="non">
+            Par téléphone <input type="radio" name="contact" value="telephone">
+            Par Email <input type="radio" name="contact" value="email" checked>
+        </fieldset>
+
+        <p>* : champs obligatoire</p>
+
+        <input type="submit" value="Valider">
+        <input type="reset" value="Effacer">
+
+    </form>
+
+    <hr>
+
+    <a href="index.html">Retour à la page d'accueil</a>
+
+</body>
+</html>
